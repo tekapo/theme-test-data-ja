@@ -11687,20 +11687,20 @@ Code is poetry</pre>
 	<category domain="category" nicename="theme"><![CDATA[Theme]]></category>
 </item>
 <item>
-	<title><![CDATA[Login/out]]></title>
+	<title><![CDATA[ログイン/ログアウト]]></title>
 	<link>https://wpthemetestdata.wordpress.com/login-out/</link>
 	<pubDate>Tue, 06 Feb 2024 23:43:11 +0000</pubDate>
 	<dc:creator><![CDATA[themereviewer]]></dc:creator>
 	<guid isPermaLink="false">https://wpthemetestdata.wordpress.com/login-out/</guid>
 	<description></description>
 	<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>Note: test this block both when logged in and logged out.</p>
+<p>注意: このブロックは、ログイン状態とログアウト状態の両方でテストしてください。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:loginout /-->
 
 <!-- wp:paragraph -->
-<p>Without redirect to current URL:</p>
+<p>現在のURLにリダイレクトしない場合:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:loginout {"redirectToCurrent":false} /-->
@@ -11790,14 +11790,14 @@ Code is poetry</pre>
 	<category domain="category" nicename="theme"><![CDATA[Theme]]></category>
 </item>
 <item>
-	<title><![CDATA[Author Biography]]></title>
+	<title><![CDATA[作成者のプロフィール情報]]></title>
 	<link>https://wpthemetestdata.wordpress.com/author-biography/</link>
 	<pubDate>Tue, 06 Feb 2024 23:47:46 +0000</pubDate>
 	<dc:creator><![CDATA[themereviewer]]></dc:creator>
 	<guid isPermaLink="false">https://wpthemetestdata.wordpress.com/author-biography/</guid>
 	<description></description>
 	<content:encoded><![CDATA[<!-- wp:heading -->
-<h2 class="wp-block-heading">Alignment</h2>
+<h2 class="wp-block-heading">配置</h2>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography /-->
@@ -11809,7 +11809,7 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"textAlign":"right"} /-->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Color</h2>
+<h2 class="wp-block-heading">色</h2>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"textAlign":"left","style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}}},"textColor":"luminous-vivid-orange"} /-->
@@ -11819,7 +11819,7 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"textAlign":"left","style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}}},"backgroundColor":"pale-cyan-blue","textColor":"luminous-vivid-orange"} /-->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Padding and margin</h2>
+<h2 class="wp-block-heading">パディングとマージン</h2>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"textAlign":"left","style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"backgroundColor":"pale-cyan-blue","textColor":"luminous-vivid-orange"} /-->
@@ -11835,11 +11835,11 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"textAlign":"left","style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}},"spacing":{"margin":{"right":"var:preset|spacing|80","left":"var:preset|spacing|80","top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"backgroundColor":"pale-cyan-blue","textColor":"luminous-vivid-orange"} /-->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Typography</h2>
+<h2 class="wp-block-heading">タイポグラフィ</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Font size</h3>
+<h3 class="wp-block-heading">フォントサイズ</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"textAlign":"left","fontSize":"small"} /-->
@@ -11851,7 +11851,7 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"textAlign":"left","fontSize":"x-large"} /-->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Appearance</h3>
+<h3 class="wp-block-heading">外観</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"style":{"typography":{"fontStyle":"italic","fontWeight":"100"}}} /-->
@@ -11861,19 +11861,19 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"style":{"typography":{"fontStyle":"italic","fontWeight":"900"}}} /-->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Line height</h3>
+<h3 class="wp-block-heading">行の高さ</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"style":{"typography":{"lineHeight":"2.8"}}} /-->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Letterspacing</h3>
+<h3 class="wp-block-heading">文字間隔</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"style":{"typography":{"letterSpacing":"5px"}}} /-->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Decoration</h3>
+<h3 class="wp-block-heading">装飾</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"style":{"typography":{"textDecoration":"underline"}}} /-->
@@ -11881,7 +11881,7 @@ Code is poetry</pre>
 <!-- wp:post-author-biography {"style":{"typography":{"textDecoration":"line-through"}}} /-->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Casing</h3>
+<h3 class="wp-block-heading">大文字と小文字</h3>
 <!-- /wp:heading -->
 
 <!-- wp:post-author-biography {"style":{"typography":{"textTransform":"uppercase"}}} /-->
@@ -11907,7 +11907,7 @@ Code is poetry</pre>
 	<category domain="category" nicename="theme"><![CDATA[Theme]]></category>
 </item>
 <item>
-	<title><![CDATA[Navigation]]></title>
+	<title><![CDATA[ナビゲーション]]></title>
 	<link>https://wpthemetestdata.wordpress.com/navigation/</link>
 	<pubDate>Wed, 07 Feb 2024 06:13:48 +0000</pubDate>
 	<dc:creator><![CDATA[]]></dc:creator>
