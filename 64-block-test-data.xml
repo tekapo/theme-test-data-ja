@@ -29,7 +29,7 @@
 	<link>https://wpthemetestdata.wordpress.com</link>
 	<description>Just another WordPress website</description>
 	<pubDate>Thu, 08 Feb 2024 06:55:31 +0000</pubDate>
-	<language>en-US</language>
+	<language>ja</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url>https://wordpress.com/</wp:base_site_url>
 	<wp:base_blog_url>https://wpthemetestdata.wordpress.com</wp:base_blog_url>
@@ -232,7 +232,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"dropCap":true} -->
-<p class="has-drop-cap">A paragraph with drop cap enabled. <strong>Note: There is a spacer block below, to clear the next block</strong>.</p>
+<p class="has-drop-cap">ドロップキャップが有効化されているパラグラフ。<strong>注意:</strong> 次のブロックをクリアするために、下にスペーサーブロックがあります。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"height":"var:preset|spacing|50"} -->
@@ -240,19 +240,19 @@
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph -->
-<p><strong>A bold paragraph.</strong></p>
+<p><strong>太字のパラグラフ。</strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><em>An italic paragraph.</em></p>
+<p><em>イタリック体のパラグラフ。</em></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><a href="#">A linked paragraph.</a></p>
+<p><a href="#">リンク付きのパラグラフ。</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><mark style="background-color:#2802f1;color:#f9ff00" class="has-inline-color">A highlighted paragraph.</mark></p>
+<p><mark style="background-color:#2802f1;color:#f9ff00" class="has-inline-color">ハイライトされたパラグラフ。</mark></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
@@ -260,144 +260,144 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}}},"textColor":"luminous-vivid-orange"} -->
-<p class="has-luminous-vivid-orange-color has-text-color has-link-color">A paragraph.</p>
+<p class="has-luminous-vivid-orange-color has-text-color has-link-color">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|vivid-green-cyan"}}}},"textColor":"luminous-vivid-orange"} -->
-<p class="has-luminous-vivid-orange-color has-text-color has-link-color">A paragraph <a href="#">with a link</a></p>
+<p class="has-luminous-vivid-orange-color has-text-color has-link-color"><a href="#">リンク付き</a>のパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|luminous-vivid-orange"}}}},"backgroundColor":"pale-cyan-blue","textColor":"luminous-vivid-orange"} -->
-<p class="has-luminous-vivid-orange-color has-pale-cyan-blue-background-color has-text-color has-background has-link-color">A paragraph.</p>
+<p class="has-luminous-vivid-orange-color has-pale-cyan-blue-background-color has-text-color has-background has-link-color">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|vivid-green-cyan"}}}},"backgroundColor":"pale-cyan-blue","textColor":"luminous-vivid-orange"} -->
-<p class="has-luminous-vivid-orange-color has-pale-cyan-blue-background-color has-text-color has-background has-link-color">A paragraph <a href="#">with a link</a></p>
+<p class="has-luminous-vivid-orange-color has-pale-cyan-blue-background-color has-text-color has-background has-link-color"><a href="#">リンク付き</a>のパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Alignment</h2>
+<h2 class="wp-block-heading">テキストの配置</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>A paragraph without alignment.</p>
+<p>テキストの配置無しのパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"left"} -->
-<p class="has-text-align-left">A left aligned paragraph.</p>
+<p class="has-text-align-left">左寄せのパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">A left centered paragraph.</p>
+<p class="has-text-align-center">中央寄せのパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"right"} -->
-<p class="has-text-align-right">A left right aligned paragraph.</p>
+<p class="has-text-align-right">右寄せのパラグラフ。</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Orientation</h2>
+<h2 class="wp-block-heading">方向</h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"align":"left","style":{"typography":{"writingMode":"vertical-rl"}}} -->
-<p class="has-text-align-left" style="writing-mode:vertical-rl">Vertical paragraph, left aligned</p>
+<p class="has-text-align-left" style="writing-mode:vertical-rl">縦方向の左寄せのパラグラフ</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"align":"left","style":{"typography":{"writingMode":"vertical-rl"}}} -->
-<p class="has-text-align-left" style="writing-mode:vertical-rl">Vertical paragraph, right aligned</p>
+<!-- wp:paragraph {"align":"right","style":{"typography":{"writingMode":"vertical-rl"}}} -->
+<p class="has-text-align-right" style="writing-mode:vertical-rl">縦方向の右寄せのパラグラフ</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Typography</h2>
+<h2 class="wp-block-heading">タイポグラフィ</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Font size</h3>
+<h3 class="wp-block-heading">フォントサイズ</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size">A paragraph.</p>
+<p class="has-small-font-size">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"medium"} -->
-<p class="has-medium-font-size">A paragraph.</p>
+<p class="has-medium-font-size">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"large"} -->
-<p class="has-large-font-size">A paragraph.</p>
+<p class="has-large-font-size">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"x-large"} -->
-<p class="has-x-large-font-size">A paragraph.</p>
+<p class="has-x-large-font-size">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Appearance</h3>
+<h3 class="wp-block-heading">外観</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"italic","fontWeight":"200"}}} -->
-<p style="font-style:italic;font-weight:200">A paragraph.</p>
+<p style="font-style:italic;font-weight:200">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"italic","fontWeight":"900"}}} -->
-<p style="font-style:italic;font-weight:900">A paragraph.</p>
+<p style="font-style:italic;font-weight:900">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Line height</h3>
+<h3 class="wp-block-heading">行の高さ</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"lineHeight":"2.4"}}} -->
-<p style="line-height:2.4">A paragraph.</p>
+<p style="line-height:2.4">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Letter spacing</h3>
+<h3 class="wp-block-heading">文字間隔</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"letterSpacing":"7px"}}} -->
-<p style="letter-spacing:7px">A paragraph.</p>
+<p style="letter-spacing:7px">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Decoration</h3>
+<h3 class="wp-block-heading">装飾</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textDecoration":"underline"}}} -->
-<p style="text-decoration:underline">A paragraph.</p>
+<p style="text-decoration:underline">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"textDecoration":"line-through"}}} -->
-<p style="text-decoration:line-through">A paragraph.</p>
+<p style="text-decoration:line-through">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Letter case</h3>
+<h3 class="wp-block-heading">大文字小文字</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"textTransform":"uppercase"}}} -->
-<p style="text-transform:uppercase">A paragraph.</p>
+<p style="text-transform:uppercase">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"textTransform":"lowercase"}}} -->
-<p style="text-transform:lowercase">A paragraph.</p>
+<p style="text-transform:lowercase">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"textTransform":"capitalize"}}} -->
-<p style="text-transform:capitalize">A paragraph.</p>
+<p style="text-transform:capitalize">パラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Padding and margin</h2>
+<h2 class="wp-block-heading">パディングとマージン</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}}} -->
-<p style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">A paragraph with padding preset: 4</p>
+<p style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">パディングプリセット4のパラグラフ。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}}} -->
-<p style="margin-top:var(--wp--preset--spacing--50);margin-right:var(--wp--preset--spacing--50);margin-bottom:var(--wp--preset--spacing--50);margin-left:var(--wp--preset--spacing--50)">A paragraph with margin preset: 4</p>
+<p style="margin-top:var(--wp--preset--spacing--50);margin-right:var(--wp--preset--spacing--50);margin-bottom:var(--wp--preset--spacing--50);margin-left:var(--wp--preset--spacing--50)">マージンプリセット4のパラグラフ。</p>
 <!-- /wp:paragraph -->]]></content:encoded>
 	<excerpt:encoded><![CDATA[]]></excerpt:encoded>
 	<wp:post_id>16</wp:post_id>
@@ -6599,7 +6599,7 @@ Code is poetry</pre>
 	<category domain="category" nicename="design"><![CDATA[Design]]></category>
 </item>
 <item>
-	<title><![CDATA[Separator]]></title>
+	<title><![CDATA[区切り]]></title>
 	<link>https://wpthemetestdata.wordpress.com/separator/</link>
 	<pubDate>Mon, 05 Feb 2024 17:01:33 +0000</pubDate>
 	<dc:creator><![CDATA[themereviewer]]></dc:creator>
@@ -6722,14 +6722,14 @@ Code is poetry</pre>
 	<category domain="category" nicename="design"><![CDATA[Design]]></category>
 </item>
 <item>
-	<title><![CDATA[Spacer]]></title>
+	<title><![CDATA[スペーサー]]></title>
 	<link>https://wpthemetestdata.wordpress.com/spacer/</link>
 	<pubDate>Mon, 05 Feb 2024 17:02:57 +0000</pubDate>
 	<dc:creator><![CDATA[themereviewer]]></dc:creator>
 	<guid isPermaLink="false">https://wpthemetestdata.wordpress.com/spacer/</guid>
 	<description></description>
 	<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>Please note that the spacer is transparent. The default height is 100px.</p>
+<p>スペーサーは透明ですのでご注意ください。デフォルトの高さは 100px です。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer -->
@@ -6737,7 +6737,7 @@ Code is poetry</pre>
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph -->
-<p>With margin preset: 4</p>
+<p>マージプリセット：4</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:spacer {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} -->
